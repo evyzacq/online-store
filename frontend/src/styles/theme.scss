@@ -1,0 +1,31 @@
+$champagne: #c9a96e;
+$champagne-light: #ead8b1;
+$champagne-deep: #8e6d34;
+$ivory: #fffaf0;
+$rose: #f4c4d9;
+$plum: #5e4b66;
+$ink: #1f1a17;
+$muted: #6c655f;
+$border: rgba(78, 61, 50, 0.12);
+$surface: rgba(255, 255, 255, 0.75);
+$shadow: 0 24px 80px rgba(54, 36, 22, 0.12);
+
+:root {
+  --color-primary: #{$champagne};
+  --color-primary-light: #{$champagne-light};
+  --color-primary-deep: #{$champagne-deep};
+  --color-rose: #{$rose};
+  --color-plum: #{$plum};
+  --color-ink: #{$ink};
+  --color-muted: #{$muted};
+  --color-border: #{$border};
+  --color-surface: #{$surface};
+  --color-page: #fff7ef;
+  --shadow-soft: #{$shadow};
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+  --font-display: "Cormorant Garamond", "Times New Roman", serif;
+  --font-body: "Inter", "Noto Sans SC", system-ui, sans-serif;
+}

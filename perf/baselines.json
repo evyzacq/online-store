@@ -1,0 +1,50 @@
+{
+  "frontend": {
+    "target": "GET /",
+    "vus": 10,
+    "duration": "30s",
+    "error_rate_lt": 0.01,
+    "p95_ms_lt": 800,
+    "p99_ms_lt": 1200
+  },
+  "gateway": {
+    "target": "GET /api/v1/products",
+    "vus": 20,
+    "duration": "30s",
+    "error_rate_lt": 0.01,
+    "p95_ms_lt": 250,
+    "p99_ms_lt": 500
+  },
+  "user_service": {
+    "target": "register + login",
+    "vus": 10,
+    "duration": "30s",
+    "error_rate_lt": 0.01,
+    "p95_ms_lt": 300,
+    "p99_ms_lt": 500
+  },
+  "product_service": {
+    "target": "list + detail + recommend",
+    "vus": 20,
+    "duration": "30s",
+    "error_rate_lt": 0.01,
+    "p95_ms_lt": 250,
+    "p99_ms_lt": 450
+  },
+  "order_service": {
+    "target": "cart + create order + list order",
+    "vus": 10,
+    "duration": "30s",
+    "error_rate_lt": 0.01,
+    "p95_ms_lt": 350,
+    "p99_ms_lt": 650
+  },
+  "payment_service": {
+    "target": "create + query + callback + refund",
+    "vus": 10,
+    "duration": "30s",
+    "error_rate_lt": 0.01,
+    "p95_ms_lt": 300,
+    "p99_ms_lt": 550
+  }
+}

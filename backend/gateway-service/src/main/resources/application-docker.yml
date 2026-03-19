@@ -1,0 +1,27 @@
+spring:
+  cloud:
+    nacos:
+      discovery:
+        server-addr: ${NACOS_SERVER_ADDR:nacos:8848}
+        enabled: false
+    service-registry:
+      auto-registration:
+        enabled: false
+    gateway:
+      routes:
+        - id: user-service
+          uri: ${USER_SERVICE_URI:http://wedding-user:8081}
+          predicates:
+            - Path=/api/v1/auth/**,/api/v1/users/**,/api/v1/addresses/**
+        - id: product-service
+          uri: ${PRODUCT_SERVICE_URI:http://wedding-product:8082}
+          predicates:
+            - Path=/api/v1/products/**,/api/v1/categories/**
+        - id: order-service
+          uri: ${ORDER_SERVICE_URI:http://wedding-order:8083}
+          predicates:
+            - Path=/api/v1/orders/**,/api/v1/cart/**
+        - id: payment-service
+          uri: ${PAYMENT_SERVICE_URI:http://wedding-payment:8084}
+          predicates:
+            - Path=/api/v1/payments/**

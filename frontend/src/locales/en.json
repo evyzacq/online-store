@@ -1,0 +1,13 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Dresses",
+    "cart": "Cart",
+    "checkout": "Checkout",
+    "login": "Login"
+  },
+  "home": {
+    "title": "Find the dress that belongs to your once-in-a-lifetime moment.",
+    "subtitle": "A luxury bridal storefront designed for discovery, confidence, and effortless purchase flow."
+  }
+}
